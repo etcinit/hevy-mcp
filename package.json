@@ -58,7 +58,6 @@
 		"@kubb/plugin-ts": "^4.20.0",
 		"@kubb/plugin-zod": "^4.20.0",
 		"@modelcontextprotocol/sdk": "^1.25.3",
-		"@sentry/node": "^10.38.0",
 		"axios": "^1.13.4",
 		"zod": "^4.3.6"
 	},
@@ -73,7 +72,6 @@
 		"@semantic-release/github": "^12.0.2",
 		"@semantic-release/npm": "^13.1.3",
 		"@semantic-release/release-notes-generator": "^14.1.0",
-		"@sentry/rollup-plugin": "^4.8.0",
 		"@types/node": "^25.1.0",
 		"@vitest/coverage-v8": "^4.0.18",
 		"abstract-syntax-tree": "^2.22.0",
